@@ -85,3 +85,19 @@ npm test
 * **Offline-First Sync:** Queue POS sales locally during load-shedding or network drops and auto-sync once reconnected.
 * **Customer Credit ("Book") Ledger:** Digital tracking for trusted community customers buying on credit.
 * **WhatsApp Restock Alerts:** Automated daily low-stock summaries sent straight to the shop owner's phone.
+
+
+# 🏪 SpazaFlow
+
+**A fast, mobile-first Point-of-Sale (POS) and inventory management web application built for independent spaza shops.**
+
+* 🔗 **Live Demo:** [https://spazaflow-app.vercel.app](https://spazaflow-app.vercel.app)
+* 🎥 **Loom Walkthrough:** [Watch 5-Minute Product & Code Demo](PASTE_YOUR_LOOM_LINK_HERE)
+* 📋 **Documentation:** [PRD](./docs/PRD.md) | [Implementation Plan](./IMPLEMENTATION_PLAN.md) | [Business Case](./Business.md)
+
+---
+
+## 📖 Overview
+**SpazaFlow** replaces traditional manual pen-and-paper bookkeeping in independent township spaza shops with a real-time digital dashboard and quick-checkout POS system.
+
+For complete documentation and source details, visit [GitHub - jjmolomo17-tech/spazaflow-app](https://github.com/jjmolomo17-tech/spazaflow-app).
